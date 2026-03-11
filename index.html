@@ -1,18 +1,26 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="zh-CN">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <title>my-first-website</title>
-  <LINK href="styles.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>五子棋游戏</title>
+  <link href="styles.css" rel="stylesheet" type="text/css" />
 </head>
-
 <body>
+  <main class="container">
+    <h1>五子棋</h1>
+    <p class="subtitle">黑棋先手，先连成五子者获胜。</p>
 
-<img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" id="octocat" alt="octocat-gif" />
+    <section class="panel">
+      <div id="status" class="status">当前回合：黑棋</div>
+      <button id="restart" type="button">重新开始</button>
+    </section>
 
-<!-- Change this code here by copy and pasting your template on line 15 -->
-<p>Welcome to your first GitHub Pages website!</p>
+    <div class="board-wrap">
+      <canvas id="board" width="600" height="600" aria-label="五子棋棋盘"></canvas>
+    </div>
+  </main>
 
+  <script src="script.js"></script>
 </body>
 </html>
